@@ -1,0 +1,53 @@
+.navbar {
+    background-color: #168fb1 !important; /* A light blue */
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+body {
+  background-color: #f2f4f7;
+  font-family: 'Sarabun', sans-serif;
+  padding: 10px;
+  color: #333;
+}
+
+/* การ์ดแต่ละใบ */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 16px;
+  margin-bottom: 30px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.card-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 8px;
+}
+
+.card-text {
+  font-size: 1px;
+  color: #110055;
+  margin-bottom: 12px;
+}
+
+.card-link {
+  font-weight: 300;
+  color: #0d6efd;
+  text-decoration: none;
+}
+
+.card-link:hover {
+  text-decoration: underline;
+}
+
+.ratio iframe {
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
